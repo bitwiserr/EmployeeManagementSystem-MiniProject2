@@ -1,0 +1,22 @@
+﻿# Build outputs
+bin/
+obj/
+Publish/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+launchSettings.json
+
+# Test outputs
+EMS.Tests/bin/
+EMS.Tests/obj/
+
+# User specific
+appsettings.Development.json
+
+# OS files
+Thumbs.db
+.DS_Store
+*.log
